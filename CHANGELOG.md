@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+
+* Amélioration technique.
+* Périodes concernées : aucune.
+* Détails :
+  - Retrait du workflow `ai-review.yml` (revue par un modèle, fournisseurs non admis) et du `.gitlab-ci.yml`, qui ne tournait plus.
+
 ## 0.2.0
 
 * Amélioration technique.
