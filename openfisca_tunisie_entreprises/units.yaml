@@ -1,0 +1,21 @@
+- name: /1
+  label:
+    one: pourcent
+    other: pourcents
+  ratio: true
+  short_label: "%"
+- name: currency
+  label:
+    one: Dinar
+    other: Dinars
+  short_label: DT
+- name: currency-DT
+  label:
+    one: Dinar
+    other: Dinars
+  short_label: DT
+- name: années
+  label:
+    one: année
+    other: années
+  short_label: ans

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.2
+
+* Amélioration technique.
+* Périodes concernées : aucune.
+* Détails :
+  - `validate_yaml.yml` : chemin des paramètres corrigé (`openfisca_tunisie_entreprises/parameters` au lieu de `openfisca_tunisia/parameters`), cause de l'échec du control center (tâche 88525).
+  - Ajout de `openfisca_tunisie_entreprises/units.yaml` (unités `/1`, `currency`, `currency-DT`, `années`), exigé par le validateur : json-model 5.2.0 accepte l'arbre.
+
 ## 0.2.1
 
 * Amélioration technique.
